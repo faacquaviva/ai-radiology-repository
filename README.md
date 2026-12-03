@@ -1,4 +1,4 @@
-# IRMII Radiology Liability and AI Insurance Research\
+# IRMII Radiology Liability and AI Insurance Research
 
 This background project builds a historical baseline for hospital costs and physician malpractice reports, in order to eventually explore hypothetical insurance scenarios for the AI tools in radiology.
 
