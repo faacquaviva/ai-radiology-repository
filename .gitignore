@@ -6,3 +6,6 @@ Output Data/
 
 *.log
 *.lst
+
+.DS_Store
+.Rhistory
