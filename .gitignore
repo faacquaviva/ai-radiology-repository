@@ -1,0 +1,8 @@
+data/raw/
+data/processed/
+Output/
+Output Data/
+*.sas7bdat
+
+*.log
+*.lst
